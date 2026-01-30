@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Resume Analyzer</h1>
+
+    <textarea id="resume" placeholder="Paste your resume here..."></textarea>
+    <textarea id="jobDesc" placeholder="Paste job description here..."></textarea>
+
+    <button onclick="analyzeResume()">Analyze</button>
+
+    <div class="result">
+        <p><strong>Match Percentage:</strong> <span id="match">0%</span></p>
+        <p><strong>Missing Skills:</strong></p>
+        <ul id="missingSkills"></ul>
+        <p><strong>Suggestions:</strong></p>
+        <p id="suggestions"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
